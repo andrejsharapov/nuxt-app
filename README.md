@@ -31,7 +31,7 @@ Open Source Web developer Portfolio on GitHub | Andrej Sharapov · Ui/Ux Designe
    - _Core & Devtools:_ `nuxt-i18n`, `@nuxtjs/axios`, `@nuxtjs/eslint-module`
    - _Reference:_ Look at [all nuxt modules][modules].
 
-8. 🧊 **[Vite + Three.js][mgi]** ![progress] (`madeas.github.io`)
+8. 🧊 **[Vite + Three.js][mgi]** ![progress] (`madeas.studio`)
 
 ---
 
@@ -53,7 +53,7 @@ Feedback, bug reports, and pull requests are welcome. Please read the [Wiki][wik
 
 [gulp]: https://github.com/andrejsharapov/gulp-vue-app
 [nuxt2]: https://github.com/andrejsharapov/nuxt-app
-[mgi]: https://madeas.github.io/?utm_source=github&utm_medium=referral&utm_campaign=sharapov&utm_content=portfolio_development
+[mgi]: https://madeas.studio/?utm_source=github&utm_medium=referral&utm_campaign=sharapov&utm_content=portfolio_development
 
 <!-- status badges -->
 
