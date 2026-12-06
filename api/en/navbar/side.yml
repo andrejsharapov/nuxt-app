@@ -97,26 +97,26 @@ data:
       # - action: "$mdiBookOpenPageVariantOutline"
       #   title: Articles
       #   to: "/articles"
-      - action: '$mdiDotsHorizontal'
-        group: 'more'
-        child:
-          - action: '$mdiVideoWirelessOutline'
-            disabled: true
-            title: Streams
-            to: '/guest-live-streams'
-          - action: '$mdiMicrophoneOutline'
-            disabled: true
-            title: Interviews
-            to: '/interviews'
-          - action: '$mdiPodcast'
-            disabled: true
-            title: Podcasts
-            to: '/podcasts'
-          - action: '$mdiAccountGroupOutline'
-            disabled: true
-            title: Conferences
-            to: '/conferences'
-        title: More
-        to: '#'
+      # - action: '$mdiDotsHorizontal'
+      #   group: 'more'
+      #   child:
+      #     - action: '$mdiVideoWirelessOutline'
+      #       disabled: true
+      #       title: Streams
+      #       to: '/guest-live-streams'
+      #     - action: '$mdiMicrophoneOutline'
+      #       disabled: true
+      #       title: Interviews
+      #       to: '/interviews'
+      #     - action: '$mdiPodcast'
+      #       disabled: true
+      #       title: Podcasts
+      #       to: '/podcasts'
+      #     - action: '$mdiAccountGroupOutline'
+      #       disabled: true
+      #       title: Conferences
+      #       to: '/conferences'
+      #   title: More
+      #   to: '#'
     title: Author
     to: '#'
