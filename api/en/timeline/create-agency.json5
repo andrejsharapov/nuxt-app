@@ -2,5 +2,8 @@
   label: 'idea',
   date: '2016-02-14',
   title: 'Creative agency',
-  caption: 'Organized a web studio of volunteers and novice web designers/developers on the uCoz platform. The creative agency "Madeas Studio".',
+  caption: 'Organized a web studio of volunteers and novice web designers/developers on the uCoz platform. The creative agency Madeas Studio.',
+  button: 'madeas.usite.pro',
+  to: 'https://madeas.usite.pro',
+  disabled: true,
 }

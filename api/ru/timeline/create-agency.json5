@@ -3,6 +3,7 @@
   date: '2016-02-14',
   title: 'Креативное агентство',
   caption: 'Организовал веб-студию волонтеров и начинающих веб-дизайнеров / разработчиков на платформе uCoz. Creative Agency Madeas Studio.',
-  button: 'Сайт',
+  button: 'madeas.usite.pro',
   to: 'https://madeas.usite.pro',
+  disabled: true,
 }
