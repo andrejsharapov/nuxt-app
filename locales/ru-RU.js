@@ -124,6 +124,7 @@ export default {
       to: 'Перейти',
       back: 'Назад',
       home: 'На главную',
+      project: 'Смотреть проект',
     },
     close: 'закрыть',
     download: 'Скачать',

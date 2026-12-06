@@ -123,6 +123,7 @@ export default {
       to: 'Go to',
       back: 'Go back',
       home: 'Return home',
+      project: 'View project',
     },
     close: 'close',
     download: 'Download',

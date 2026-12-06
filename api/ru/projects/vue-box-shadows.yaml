@@ -1,5 +1,5 @@
 - title: vue-box-shadows
-  type: dev tools
+  type: dev-tool
   created: '2022-07-18'
   desc: Легкий пакет с директивой vue.js для добавления красивых и воздушных теней из коллекции теней box-shadow.css
   url: https://github.com/andrejsharapov/vue3-box-shadows

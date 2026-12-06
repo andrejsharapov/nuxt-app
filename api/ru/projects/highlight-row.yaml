@@ -1,0 +1,9 @@
+- title: Расширение Highlight Row
+  type: vs-code-extension
+  created: '2026-06-06'
+  desc: 'Расширение добавляет в VS Code возможность вручную закреплять подсветку отдельных строк, и эта подсветка не пропадает, когда ты убираешь с них курсор (в отличие от встроенной подсветки текущей строки).'
+  url: https://marketplace.visualstudio.com/items?itemName=andrejsharapov.highlight-row
+  img:
+    src: https://github.com/andrejsharapov/highlight-row/blob/main/icon.png?raw=true
+    alt: 'VSCode extension Highlight Row'
+  blank: true

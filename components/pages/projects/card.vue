@@ -78,7 +78,7 @@
             :target="project.blank ? '_blank' : '_self'"
             rel="noopener noreferrer"
           >
-            {{ $t('btn.go.to') }}
+            {{ $t('btn.go.project') }}
             <v-icon right>{{ mdiOpenInNew }}</v-icon>
           </v-btn>
         </v-card>

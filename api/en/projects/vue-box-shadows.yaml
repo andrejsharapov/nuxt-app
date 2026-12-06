@@ -1,5 +1,5 @@
 - title: vue-box-shadows
-  type: dev tools
+  type: dev-tool
   created: '2022-07-18'
   desc: Lightweight package with vue.js directive for adding beautiful and airy shadows from the box-shadow.css collection of shadows.
   url: https://github.com/andrejsharapov/vue3-box-shadows

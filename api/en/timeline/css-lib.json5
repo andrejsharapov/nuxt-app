@@ -4,5 +4,5 @@
   title: 'CSS Shadows Collection',
   caption: 'Development of a cross-browser collection of CSS-shadows "CSS Box-Shadows Library". Building the library required learning VScode, Gulp, SASS, and more.',
   button: 'Website',
-  to: 'https://madeas.github.io/box-shadows/',
+  to: 'https://github.com/madeas/box-shadows.css',
 }

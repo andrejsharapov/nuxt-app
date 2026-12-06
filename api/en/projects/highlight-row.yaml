@@ -1,0 +1,9 @@
+- title: Highlight Row Extension
+  type: vs-code-extension
+  created: '2026-06-06'
+  desc: 'VSCode extension: Right-click on a row -> highlight/unhighlight row permanently.'
+  url: https://marketplace.visualstudio.com/items?itemName=andrejsharapov.highlight-row
+  img:
+    src: https://github.com/andrejsharapov/highlight-row/blob/main/icon.png?raw=true
+    alt: 'VSCode extension Highlight Row'
+  blank: true

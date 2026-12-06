@@ -23,6 +23,7 @@ v-timeline.timeline-items.my-4(
             v-btn.primary--text.py-4(
               text,
               small,
+              :disabled='l.disabled',
               :href='l.to',
               target='_blank'
             ) {{ l.button }}
