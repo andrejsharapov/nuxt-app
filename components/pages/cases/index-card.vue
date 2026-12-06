@@ -23,7 +23,7 @@ draggable.case-index.d-grid.grid-cols-sm-2.grid-cols-md-3.grid-cols-lg-4.gap-6(
             v-list-item-title.d-block.pt-4.text-uppercase.font-weight-bold(
               tag='span'
             ) {{ card.title }}
-            v-btn.mt-8.rounded-lg(outlined, color='white') {{ $t("btn.go.to") }}
+            //- v-btn.mt-8.rounded-lg(outlined, color='white') {{ $t("btn.go.to") }}
 </template>
 
 <script>
