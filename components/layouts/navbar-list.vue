@@ -62,9 +62,9 @@ v-list.navbar__list.hidden-x
         v-list-item-content
           v-list-item-title {{ itemOne.title }}
 
-  v-list(v-if='!miniVariant')
-    v-list-item
-      s-layout-components-poll(:mini-variant='miniVariant')
+  //- v-list(v-if='!miniVariant')
+  //-   v-list-item
+  //-     s-layout-components-poll(:mini-variant='miniVariant')
 </template>
 
 <script>
