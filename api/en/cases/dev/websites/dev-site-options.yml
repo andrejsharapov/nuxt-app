@@ -168,7 +168,7 @@ chartSeries:
       - null
       - null
       - null
-      - null
+      - 1
       - null
   - name: uCoz
     data:
@@ -237,9 +237,9 @@ chartSeries:
       - null
       - null
       - 2
-      - 0
+      - null
       - 1
-      - 0
+      - null
       - 1
       - null
       - null
@@ -259,7 +259,7 @@ chartSeries:
       - null
       - null
       - 1
-      - 0
+      - null
       - 1
       - null
       - null
@@ -342,12 +342,12 @@ chartSeries:
       - null
       - null
       - 1
-      - 1
-      - 1
-      - 1
-      - 1
-      - 1
-      - 1
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
       - 1
       - null
   - name: Laravel (Blade)
@@ -389,4 +389,24 @@ chartSeries:
       - 1
       - null
       - null
+      - null
+  - name: Astro
+    data:
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - null
+      - 1
       - null
