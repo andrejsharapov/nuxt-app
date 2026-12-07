@@ -16,8 +16,15 @@ v-timeline.timeline-items.my-4(
     v-sheet.rounded(v-box-shadow='$vuetify.theme.dark ? 3 : 18')
       v-list-item.px-0(three-line)
         v-list-item-content.py-0
-          v-card-title.anchor-link.font-weight-bold(:id='l.slug') {{ l.title }}
-            nuxt-link.ml-2.d-none.d-sm-inline-block(:to='`#${l.slug}`') #
+          v-card-title.anchor-link.d-flex.justify-space-between.font-weight-bold(:id='l.slug')
+            div {{ l.title }}
+              nuxt-link.ml-2.d-none.d-sm-inline-block(:to='`#${l.slug}`') #
+            v-list-item-avatar.ma-0.d-none.d-sm-block(tile, width='auto')
+              v-chip.v-chip--active.ml-4.mt-1.not-pointer(
+                label,
+                dark,
+                :color='"label--" + l.label'
+              ) {{ l.label }}
           v-card-text.pt-0 {{ l.caption }}
           v-card-text(v-if='l.button')
             v-btn.primary--text.py-4(
@@ -28,12 +35,6 @@ v-timeline.timeline-items.my-4(
               target='_blank'
             ) {{ l.button }}
               v-icon(right) {{ mdiOpenInNew }}
-        v-list-item-avatar.d-none.d-sm-block(tile, width='auto')
-          v-chip.v-chip--active.mr-4.not-pointer(
-            label,
-            dark,
-            :color='"label--" + l.label'
-          ) {{ l.label }}
 </template>
 
 <script>

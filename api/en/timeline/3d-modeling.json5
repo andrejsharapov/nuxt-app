@@ -1,8 +1,0 @@
-{
-  label: 'design',
-  date: '2023-07-10',
-  title: '3D Modeling',
-  caption: 'Started doing 3d modeling in Blockbench.',
-  button: 'View',
-  to: '/works/modeling',
-}

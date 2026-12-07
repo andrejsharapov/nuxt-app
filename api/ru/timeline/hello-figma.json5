@@ -2,7 +2,7 @@
   label: 'design',
   date: '2019-03-17',
   title: 'Figma',
-  caption: 'Начал изучать Figma и создавать первые шаблоны.',
+  caption: 'Узнал о новом инструменте для веб-дизайнеров под названием Figma. Отказался от фотошопа и начал создавать первые шаблоны там.',
   button: 'Figma',
   to: 'https://www.figma.com/@andrejsharapov/',
 }

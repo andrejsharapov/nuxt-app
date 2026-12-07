@@ -1,0 +1,8 @@
+{
+  label: 'design',
+  date: '2023-07-10',
+  title: '3D Modeling',
+  caption: 'Started doing 3D modeling in Blockbench. I have been maintaining my own texture pack for several years, which originally only replaced images. After learning about the ability to modify object geometry, I decided to dive deeper into this area. Having successfully redesigned several models and grasped the mechanics, I published an open-source repository on GitHub containing ready-made JSON block models and separate add-ons for different game versions to share my work with the community.',
+  button: 'Models',
+  to: 'https://github.com/andrejsharapov/mctpms',
+}

@@ -1,0 +1,8 @@
+{
+  label: 'idea',
+  date: '2018-04-18',
+  title: 'Коллекция CSS-теней',
+  caption: 'Разработка кроссбраузерной коллекции теней CSS Box-Shadows library. Для её создания потребовалось изучить VS Code, Gulp, SASS и многое другое.',
+  button: 'Репозиторий',
+  to: 'https://github.com/madeas/box-shadows.css',
+}
