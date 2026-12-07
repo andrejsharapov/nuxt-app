@@ -23,7 +23,7 @@
   v-container
     v-row
       v-col(cols='12', sm='8')
-        p(v-html="$t('pages.photoshop.message', { link: \"<a href='https://vk.com/madeasstudio' target='_blank' title='madeasstudio'>madeasstudio</a>\" })")
+        p(v-html="$t('pages.photoshop.message')")
 
       v-col.d-none.d-sm-block.mt-sm-n16.text-center(
         cols='12',
