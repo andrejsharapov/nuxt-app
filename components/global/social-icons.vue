@@ -6,6 +6,7 @@
     :class='classColor',
     icon,
     :plain='plain',
+    :aria-label='title'
     :data-title='title',
     :href='to',
     target='_blank',

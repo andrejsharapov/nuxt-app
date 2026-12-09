@@ -104,11 +104,12 @@ export default {
   },
   pwa: {
     meta: {
+      lang: false,
       canonical: false,
       author: appMeta.app.en.author.name,
       name: appMeta.app.en.author.name,
       viewport:
-        'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=1',
+        'width=device-width, initial-scale=1, maximum-scale=5, user-scalable=1',
       nativeUI: true,
       ogHost: appMeta.host.name,
       ogImage: {

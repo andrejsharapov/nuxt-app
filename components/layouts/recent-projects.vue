@@ -13,11 +13,14 @@
     transition='scroll-y-reverse-transition'
   )
     template(#activator='{ on: menu }')
-      v-btn.mx-2(icon, v-on='{ ...menu }')
+      v-btn.mx-2(
+        icon,
+        :aria-label='$t("projects.recent")',
+        v-on='{ ...menu }'
+      )
         v-badge(
           v-if='recentProjects.length >= 1',
           :content='recentProjects.length',
-          :aria-label='$t("projects.recent")'
           label='projects',
           left,
           overlap,
