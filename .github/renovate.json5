@@ -10,10 +10,13 @@
   ],
   "ignoreDeps": [
     // It is undesirable to update the dependencies indicated in the comments
-    "@nuxt/content",
+    "@babel/eslint-parser", // "^7.19.1"
+    "@mdi/js", // "^7.0.96",
+    "@nuxt/content", // "^1.15.1",
     "@nuxtjs/google-fonts",
     "@nuxtjs/html-validator",
     "css-loader",
+    "nuxt", // "^2.15.8"
     "postcss", // "^7.0.38"
     "postcss-custom-media", // "^7.0.8"
     "postcss-hexrgba", // "^2.0.1"
@@ -27,6 +30,8 @@
     "stylelint",
     "stylus", // "^0.54.8"
     "stylus-loader", // "^5.0.0"
+    "three", // "0.146.0"
+    "vue-apexcharts" // "1.6.2"
     "vue-github-button" // "1.0.3"
   ],
   "ignorePaths": [
