@@ -7748,10 +7748,10 @@ map-visit@^1.0.0:
   dependencies:
     object-visit "^1.0.0"
 
-markdown-it-attrs@^4.1.4:
-  version "4.5.0"
-  resolved "https://registry.yarnpkg.com/markdown-it-attrs/-/markdown-it-attrs-4.5.0.tgz#9903e098f78c5e9ec2b85f7b2307eb72ed69a270"
-  integrity sha512-dsuEyK/MDAYsdZLDIaDAQXz5+gP0AAbJ4ZjOSB0w+ZGe4lLbzyCgGg0LApC6j9zUK2F+2SA9VkzXfyNG9hL/8g==
+markdown-it-attrs@^5.0.0:
+  version "5.0.1"
+  resolved "https://registry.yarnpkg.com/markdown-it-attrs/-/markdown-it-attrs-5.0.1.tgz#4a6fb9aad33445319f281194266ec082b8fb7eb8"
+  integrity sha512-dTP49/FLERwbgqmfIG5LwnC99qecIJYalKQbl3pY+7Hajk+Z+cazeEZaKwofpM9KFxvfRVF0UN9GYxKKAakfNg==
 
 markdown-it-div@^1.1.0:
   version "1.1.0"
