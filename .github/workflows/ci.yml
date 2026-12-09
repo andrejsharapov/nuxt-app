@@ -5,13 +5,34 @@ on:
     branches: [master, develop]
 
     paths-ignore:
+      - '.github/**'
+      - '.vscode/**'
+      - '.eslintrc.js'
       - '.gitignore'
-      - '.prettierignore'
+      - '.markdownlint.json'
+      - '.prettierrc'
+      - 'commitlint.config.js'
+      - 'jsconfig.json'
+      - 'stylelint.config.js'
+      - 'renovate.json5'
       - 'LICENSE'
       - '**.md'
 
   pull_request:
     branches: [master, develop]
+    paths-ignore:
+      - '.github/**'
+      - '.vscode/**'
+      - '.eslintrc.js'
+      - '.gitignore'
+      - '.markdownlint.json'
+      - '.prettierrc'
+      - 'commitlint.config.js'
+      - 'jsconfig.json'
+      - 'stylelint.config.js'
+      - 'renovate.json5'
+      - 'LICENSE'
+      - '**.md'
 
 jobs:
   build:
@@ -19,12 +40,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 16.17.1
+          node-version: 16.20.2
           cache: yarn
 
       - name: Install dependencies

@@ -1,64 +1,89 @@
 {
-  "automerge": false,
-  "baseBranches": [
-    "master"
+  automerge: false,
+  baseBranches: ['master'],
+  extends: [
+    'config:recommended',
+    ':semanticCommits',
+    ':semanticCommitTypeAll(chore)',
   ],
-  "extends": [
-    "config:base",
-    ":semanticCommits",
-    ":semanticCommitTypeAll(chore)"
+  ignoreDeps: [
+    'node',
+    'css-loader',
+    'stylus',
+    'stylus-loader',
+    'pug',
+    'pug-plain-loader',
+    'postcss',
+    'postcss-custom-media',
+    'postcss-hexrgba',
+    'postcss-html',
+    'postcss-mixins',
+    'postcss-nested',
+    'postcss-responsive-type',
+    'postcss-sorting',
+    'postcss-url',
+    'postcss-utilities',
+    '@babel/eslint-parser',
+    'babel-eslint',
+    'eslint',
+    'eslint-config-prettier',
+    'eslint-plugin-nuxt',
+    'eslint-plugin-prettier',
+    'eslint-plugin-vue',
+    'prettier',
+    'stylelint',
+    'stylelint-config-prettier',
+    'stylelint-config-property-sort-order-smacss',
+    'stylelint-config-recommended-vue',
+    'stylelint-config-standard',
+    '@commitlint/cli',
+    '@commitlint/config-conventional',
+    'husky',
+    'lint-staged',
+    '@nuxt/components',
+    '@nuxt/content',
+    '@nuxtjs/axios',
+    '@nuxtjs/eslint-config',
+    '@nuxtjs/eslint-module',
+    '@nuxtjs/google-analytics',
+    '@nuxtjs/google-fonts',
+    '@nuxtjs/gtm',
+    '@nuxtjs/html-validator',
+    '@nuxtjs/markdownit',
+    '@nuxtjs/pwa',
+    '@nuxtjs/robots',
+    '@nuxtjs/sitemap',
+    '@nuxtjs/style-resources',
+    '@nuxtjs/stylelint-module',
+    '@nuxtjs/svg',
+    '@nuxtjs/vuetify',
+    '@nuxtjs/yandex-metrika',
+    'nuxt-i18n',
+    'three',
+    'apexcharts',
+    'vue-apexcharts',
+    'vue-github-button',
+    'vuedraggable',
+    'vue-notification',
+    'prism-themes',
   ],
-  "ignoreDeps": [
-    // It is undesirable to update the dependencies indicated in the comments
-    "@babel/eslint-parser", // "^7.19.1"
-    "@mdi/js", // "^7.0.96",
-    "@nuxt/content", // "^1.15.1",
-    "@nuxtjs/google-fonts",
-    "@nuxtjs/html-validator",
-    "css-loader",
-    "nuxt", // "^2.15.8"
-    "postcss", // "^7.0.38"
-    "postcss-custom-media", // "^7.0.8"
-    "postcss-hexrgba", // "^2.0.1"
-    "postcss-html", // "^1.3.0"
-    "postcss-mixins", // "^6.2.3"
-    "postcss-nested", // "^4.2.3"
-    "postcss-sorting", // "^5.0.1"
-    "postcss-url", // "^9.0.0"
-    "postcss-utilities", // "0.8.4"
-    "prism-themes",
-    "stylelint",
-    "stylus", // "^0.54.8"
-    "stylus-loader", // "^5.0.0"
-    "three", // "0.146.0"
-    "vue-apexcharts" // "1.6.2"
-    "vue-github-button" // "1.0.3"
-  ],
-  "ignorePaths": [
-    "**/tests/**"
-  ],
-  "labels": [
-    "Dependencies"
-  ],
-  "lockFileMaintenance": {
-    "enabled": true
+  ignorePaths: ['**/test/**', '**/tests/**'],
+  labels: ['Dependencies'],
+  lockFileMaintenance: {
+    enabled: false,
   },
-  "major": {
-    "stabilityDays": 14
-  },
-  "minor": {
-    "stabilityDays": 7
-  },
-  "packageRules": [
+  packageRules: [
     {
-      "matchBaseBranches": [
-        "master"
-        // ,"develop"
-      ],
-      "matchDepTypes": [
-        "devDependencies"
-      ],
-      "automerge": true
-    }
-  ]
+      matchPackageNames: ['nuxt'],
+      allowedVersions: '<3.0.0',
+    },
+    {
+      matchUpdateTypes: ['major'],
+      minimumReleaseAge: '14 days',
+    },
+    {
+      matchUpdateTypes: ['minor'],
+      minimumReleaseAge: '7 days',
+    },
+  ],
 }

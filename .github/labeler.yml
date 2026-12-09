@@ -1,21 +1,33 @@
 documentation:
-  - README.md
-  - CONTRIBUTING.md
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'README.md'
+          - 'CONTRIBUTING.md'
 
 update:
-  - config/*
-  - .eslintrc.js
-  - .gitignore
-  - .markdownlint.json
-  - CHANGELOG.md
-  - stylelint.config.js
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'config/*'
+          - '.eslintrc.js'
+          - '.gitignore'
+          - '.markdownlint.json'
+          - 'CHANGELOG.md'
+          - 'stylelint.config.js'
 
 testing:
-  - __tests__/**/*
-  - pages/tests/**/*
-  
+  - changed-files:
+      - any-glob-to-any-file:
+          - '__tests__/**/*'
+          - 'pages/tests/**/*'
+
 dependencies:
-  - package.json
-  
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'package.json'
+          - 'yarn.lock'
+          - 'renovate.json'
+
 # workflow:
-  # - .github/workflows/*
+#   - changed-files:
+#       - any-glob-to-any-file:
+#           - '.github/workflows/*'
