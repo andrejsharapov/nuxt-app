@@ -110,14 +110,19 @@ export default {
     },
   },
   author: {
-    title: 'Автор | автор',
-    name: 'Андрей Шарапов',
-    position: ['UI/UX дизайнер', 'Фронтенд разработчик'],
+    inn: {
+      name: 'ИНН',
+      value: '772983532768',
+    },
     job: {
       status: `${config.author.job.status}`,
       title: 'Предложить работу',
     },
+    name: 'Андрей Шарапов',
+    position: ['UI/UX дизайнер', 'Фронтенд разработчик'],
     region: 'Россия, Москва',
+    'self-employed': 'Шарапов Андрей Николаевич (НПД)',
+    title: 'Автор | автор',
   },
   btn: {
     go: {

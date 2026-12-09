@@ -60,17 +60,17 @@
                 //- !SECTION
 
             //- license
-            v-subheader {{ $t("app.license") }}
-            v-list-item(
-              :href='doc.content.license.to',
-              target='_blank',
-              rel='noopener noreferrer'
-            )
-              v-list-item-avatar(:color='doc.content.license.type')
-                v-icon(size='28', color='blue-grey darken-4') {{ doc.content.license.icon }}
-              v-list-item-content
-                v-list-item-title {{ $t("app.license") }}
-                v-list-item-subtitle {{ doc.content.license.subtitle }}
+            //- v-subheader {{ $t("app.license") }}
+            //- v-list-item(
+            //-   :href='doc.content.license.to',
+            //-   target='_blank',
+            //-   rel='noopener noreferrer'
+            //- )
+            //-   v-list-item-avatar(:color='doc.content.license.type')
+            //-     v-icon(size='28', color='blue-grey darken-4') {{ doc.content.license.icon }}
+            //-   v-list-item-content
+            //-     v-list-item-title {{ $t("app.license") }}
+            //-     v-list-item-subtitle {{ doc.content.license.subtitle }}
 
           v-divider
 
@@ -93,13 +93,12 @@
       //- /SECTION
 
       v-col.mt-4.mt-sm-0.mr-auto.py-0.d-flex.align-center.justify-center(
-        v-if='$vuetify.breakpoint.smAndUp',
         cols='auto',
         sm='11',
         md='7',
         offset-x
       )
-        span(v-html='doc.content.message ? doc.content.message : ""')
+        span {{ $t('author.self-employed') }} · {{ $t('author.inn.name') + ': ' + $t('author.inn.value') }}
 </template>
 
 <script>

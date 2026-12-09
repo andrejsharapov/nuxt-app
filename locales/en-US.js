@@ -109,14 +109,19 @@ export default {
     },
   },
   author: {
-    title: 'Author | author',
-    name: 'Andrej Sharapov',
-    position: ['UI/UX Designer', 'Frontend Developer'],
+    inn: {
+      name: 'Tax ID',
+      value: '772983532768',
+    },
     job: {
       status: `${config.author.job.status}`,
       title: 'To offer a job',
     },
+    name: 'Andrej Sharapov',
+    position: ['UI/UX Designer', 'Frontend Developer'],
     region: 'Russia, Moscow',
+    'self-employed': 'Andrej Sharapov (Self-employed)',
+    title: 'Author | author',
   },
   btn: {
     go: {
