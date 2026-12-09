@@ -60,7 +60,7 @@ v-app(v-resize='onResize')
 
     v-spacer(:class='{ "order-4": rightPosition === 0 }')
     
-    v-tooltip(bottom)
+    v-tooltip(left)
       template(#activator='{ on: settings }')
         v-btn(
           icon,
