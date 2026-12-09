@@ -1,0 +1,89 @@
+# Andrej Sharapov — UI/UX Designer & Frontend Developer
+
+> Personal portfolio of Andrej Sharapov (sharapov.dev). UI/UX design, frontend development, Vue.js / Nuxt architecture, web design, branding, and digital product case studies. Available in Russian (default) and English (`/en`).
+
+## Main Pages
+
+- [Главная (RU)](https://sharapov.dev/): Основная информация, ключевые компетенции и избранные работы.
+- [Home (EN)](https://sharapov.dev/en): Portfolio overview, key skills, and featured projects.
+
+- [Хронология (RU)](https://sharapov.dev/timeline): Профессиональный путь и этапы развития.
+- [Timeline (EN)](https://sharapov.dev/en/timeline): Career timeline and professional milestones.
+
+- [Сертификаты (RU)](https://sharapov.dev/certificates): Профильное обучение и сертификация.
+- [Certificates (EN)](https://sharapov.dev/en/certificates): Courses, education, and certifications.
+
+- [Все работы (RU)](https://sharapov.dev/cases): Все виды работ.
+- [Cases (EN)](https://sharapov.dev/en/cases): All cases.
+
+- [Проекты (RU)](https://sharapov.dev/projects): Собственные и open-source проекты.
+- [Projects (EN)](https://sharapov.dev/en/projects): Personal and open-source projects.
+
+## Cases: UI/UX & Graphic Design
+
+- [Все дизайн-кейсы (RU)](https://sharapov.dev/cases/design): Обзор проектов по дизайну.
+- [Design Cases (EN)](https://sharapov.dev/en/cases/design): Overview of UI/UX and graphic design case studies.
+
+- [Веб-дизайн (RU)](https://sharapov.dev/cases/design/websites): Кейсы по дизайну сайтов.
+- [Websites Design (EN)](https://sharapov.dev/en/cases/design/websites): Website design case studies.
+
+- [Логотипы и айдентика (RU)](https://sharapov.dev/cases/design/logo): Разработка логотипов.
+- [Logos & Branding (EN)](https://sharapov.dev/en/cases/design/logo): Logo and brand identity case studies.
+
+- [Дизайн приложений (RU)](https://sharapov.dev/cases/design/apps): Проектирование интерфейсов мобильных и веб-приложений.
+- [Apps Design (EN)](https://sharapov.dev/en/cases/design/apps): Mobile and web application UI/UX case studies.
+
+- [Email-рассылки (RU)](https://sharapov.dev/cases/design/email): Дизайн писем для Lamoda, O'STIN, IM Kosmetik.
+- [Email Design (EN)](https://sharapov.dev/en/cases/design/email): Email template design case studies.
+
+- [Квизы (RU)](https://sharapov.dev/cases/design/quiz): Дизайн интерактивных квизов — Coffee, Nuti Travel.
+- [Quiz Design (EN)](https://sharapov.dev/en/cases/design/quiz): Interactive quiz UI/UX case studies.
+
+- [Иллюстрации (RU)](https://sharapov.dev/cases/design/illustrations): Векторная и цифровая иллюстрация.
+- [Illustrations (EN)](https://sharapov.dev/en/cases/design/illustrations): Vector and digital illustration projects.
+
+- [Полиграфия (RU)](https://sharapov.dev/works/printing): Дизайн печатной продукции.
+- [Printing (EN)](https://sharapov.dev/en/works/printing): Print design works.
+
+- [Photoshop (RU)](https://sharapov.dev/works/photoshop): Коллажи и ретушь.
+- [Photoshop (EN)](https://sharapov.dev/en/works/photoshop): Photo manipulation and retouching.
+
+- [Рисунки (RU)](https://sharapov.dev/works/drawings): Графика и скетчи.
+- [Drawings (EN)](https://sharapov.dev/en/works/drawings): Sketches and graphic art.
+
+## Cases: Frontend & Web Development
+
+- [Все кейсы разработки (RU)](https://sharapov.dev/cases/dev): Обзор проектов по фронтенд-разработке.
+- [Development Cases (EN)](https://sharapov.dev/en/cases/dev): Overview of frontend and web development case studies.
+
+- [Разработка и редизайн сайтов (RU)](https://sharapov.dev/cases/dev/websites): Реализация и редизайн — Landing Ecology, RPN Sphere, Lab CCHA, Lab RIC, NG Bezopasnost.
+- [Web Development (EN)](https://sharapov.dev/en/cases/dev/websites): Website development and redesign case studies.
+
+- [Веб-приложения (RU)](https://sharapov.dev/cases/dev/apps): Разработка интерактивных приложений.
+- [Dev Apps (EN)](https://sharapov.dev/en/cases/dev/apps): Web application development case studies.
+
+- [HTML5-баннеры (RU)](https://sharapov.dev/cases/dev/banners): Анимированные рекламные баннеры — Alpari, Chatovod, uCalc, GK RTE.
+- [HTML5 Banners (EN)](https://sharapov.dev/en/cases/dev/banners): Animated HTML5 advertising banners.
+
+- [Примеры кода (RU)](https://sharapov.dev/works/coding): Эксперименты с кодом и фронтендом.
+- [Coding (EN)](https://sharapov.dev/en/works/coding): Frontend experiments and code snippets.
+
+- [3D-моделирование (RU)](https://sharapov.dev/works/modeling): 3D-графика и модели в Blockbench и Blender.
+- [3D Modeling (EN)](https://sharapov.dev/en/works/modeling): 3D graphics and models in Blockbench и Blender.
+
+## Pricing
+
+- [Услуги дизайна — цены (RU)](https://sharapov.dev/pricing/design): Стоимость UI/UX дизайна сайтов, логотипов и графики.
+- [Design Pricing (EN)](https://sharapov.dev/en/pricing/design): UI/UX, web design, and branding rates.
+
+- [Услуги разработки — цены (RU)](https://sharapov.dev/pricing/dev): Стоимость верстки и фронтенд-разработки.
+- [Development Pricing (EN)](https://sharapov.dev/en/pricing/dev): Frontend development and layout rates.
+
+## Contact
+
+- [Контакты (RU)](https://sharapov.dev/contact): Способы связи и социальные сети.
+- [Contact (EN)](https://sharapov.dev/en/contact): Contact details and social links.
+
+## Optional
+
+- [XML Sitemap](https://sharapov.dev/sitemap.xml): Полная карта всех страниц сайта.
