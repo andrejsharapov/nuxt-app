@@ -17,6 +17,7 @@
         v-badge(
           v-if='recentProjects.length >= 1',
           :content='recentProjects.length',
+          :aria-label='$t("projects.recent")'
           label='projects',
           left,
           overlap,

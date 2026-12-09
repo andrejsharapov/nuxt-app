@@ -16,24 +16,21 @@
             icon,
             :disabled='$t("author.job.status") !== "1"',
             :href='`mailto:an.sharapov90@gmail.com?subject=${$t("author.job.title")}`',
+            :aria-label='$t("author.job.title")'
             rel='noopener noreferrer',
             v-on='email'
           )
-            v-icon {{ $t("author.job.status") !== 1 ? mdiBriefcaseVariantOffOutline : mdiBriefcaseVariantOutline }}
+            v-icon {{ mdiEmailOutline }}
         span.text-no-wrap {{ $t("author.job.title") }}
 </template>
 
 <script>
-import {
-  mdiBriefcaseVariantOutline,
-  mdiBriefcaseVariantOffOutline,
-} from '@mdi/js'
+import { mdiEmailOutline } from '@mdi/js'
 
 export default {
   name: 'JobOffer',
   data: () => ({
-    mdiBriefcaseVariantOutline,
-    mdiBriefcaseVariantOffOutline,
+    mdiEmailOutline,
   }),
 }
 </script>

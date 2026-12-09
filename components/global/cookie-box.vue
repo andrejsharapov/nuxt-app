@@ -2,6 +2,7 @@
 vue-if-bot
   cookie-consent.d-flex.flex-column.flex-md-row.pa-3.shadow-md(
     transition='scale-transition'
+    aria-label='cookie'
   )
     template(#message)
       .white--text
@@ -16,6 +17,7 @@ vue-if-bot
     template(#button)
       v-btn.btn.btn-info.mt-2.mt-md-0.ml-md-2(
         :block='$vuetify.breakpoint.xs',
+        aria-label='accept cookies'
         large,
         color='primary'
       )

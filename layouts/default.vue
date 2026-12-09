@@ -28,33 +28,43 @@ v-app(v-resize='onResize')
           icon,
           v-on='{ ...sidebar }',
           :class='{ "order-4": rightPosition === 0 }',
+          :aria-label='$t("site.navbar.name")'
           @click.stop='drawer = !drawer'
         )
           v-icon {{ drawer ? mdiSegment : mdiSortVariant }}
       span {{ $t("site.navbar.name") }}
-    v-spacer(:class='{ "order-1": rightPosition === 0 }')
 
+    v-spacer(
+      v-if="$vuetify.breakpoint.smAndDown"
+      :class='{ "order-1": rightPosition === 0 }')
+    
     lazy-s-layout-recent-projects(:class='{ "order-2": rightPosition === 0 }')
     lazy-s-layout-job-offer(:class='{ "order-3": rightPosition === 0 }')
 
-    v-btn.rounded-xl.mx-2(
-      v-if='$i18n.locale === "ru" && $vuetify.breakpoint.mdAndUp',
-      dark,
-      depressed,
-      href='https://t.me/andrejsharapov',
-      target='_blank',
-      rel='noopener noreferrer',
-      color='blue',
-      style='text-transform: none',
-      :class='{ "order-1": rightPosition === 0 }'
-    )
-      v-icon(left) $telegramOutline
-      | Написать в телеграм
+    v-tooltip(bottom)
+      template(#activator='{ on: telegram }')
+        v-btn.d-grid.place-items-center.mx-2(
+          v-if='$i18n.locale === "ru"',
+          icon,
+          dark,
+          color='blue',
+          href='https://t.me/andrejsharapov',
+          target='_blank',
+          rel='noopener noreferrer',
+          aria-label='Написать в телеграм'
+          :class='{ "order-1": rightPosition === 0 }',
+          v-on='telegram'
+        )
+          v-icon $telegramOutline
+      span Написать в телеграм
 
+    v-spacer(:class='{ "order-4": rightPosition === 0 }')
+    
     v-tooltip(bottom)
       template(#activator='{ on: settings }')
         v-btn(
           icon,
+          :aria-label='$t("app.appearance.name")'
           :class='{ "order-0": rightPosition === 0 }',
           v-on='settings',
           @click.stop='rightDrawer = !rightDrawer'

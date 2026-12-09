@@ -33,6 +33,7 @@ mixin sheet(color, saturation, size)
             text,
             plain,
             :href='storyLocale().path',
+            :aria-label='storyLocale().title'
             :color='hover ? "grey darken-2" : "grey lighten-1"',
             rel='noopener noreferrer',
             target='_blank'
@@ -42,7 +43,7 @@ mixin sheet(color, saturation, size)
       //- ANCHOR 2/3 author info
       .col-span-md-2.col-span-xl-3
         h1.mb-3.text-h2.text-center.text-md-left.font-weight-medium {{ $t('author.name') }}
-        h3.mb-8.text-h5.text-sm-h3.text-lg-h2.text-center.text-md-left.font-weight-bold.text-gradient(
+        h2.mb-8.text-h5.text-sm-h3.text-lg-h2.text-center.text-md-left.font-weight-bold.text-gradient(
           style='background-image: linear-gradient(180deg, var(--v-info-lighten2), var(--v-accent-darken1))'
         )
           strong {{ this.$t('author.position[0]') }},
@@ -154,6 +155,7 @@ mixin sheet(color, saturation, size)
                   template(#activator='{ on }', v-if='!$vuetify.breakpoint.xs')
                     v-btn.mx-auto.mr-sm-auto.ml-sm-6(
                       icon,
+                      aria-label='timeline'
                       :to='localePath("/timeline")',
                       v-on='on'
                     )
@@ -165,6 +167,7 @@ mixin sheet(color, saturation, size)
               :block='$vuetify.breakpoint.xs',
               :to='localePath("/timeline")',
               x-large,
+              aria-label='timeline'
               color='primary',
               :class='$vuetify.breakpoint.mdAndUp && hover ? "shadow-xl scale-125 -translate-y-1" : "shadow-sm"'
             ) {{ $t('more.events') }}
@@ -204,6 +207,7 @@ mixin sheet(color, saturation, size)
               :block='$vuetify.breakpoint.xs',
               :to='localePath("/cases")',
               x-large,
+              :aria-label='$t("pages.cases.title")'
               color='primary',
               :class='$vuetify.breakpoint.mdAndUp && hover ? "shadow-xl scale-125 -translate-y-1" : "shadow-sm"'
             ) {{ $t('all') }} {{ $t('pages.cases.title') }}
@@ -250,6 +254,7 @@ mixin sheet(color, saturation, size)
               :block='$vuetify.breakpoint.xs',
               :to='localePath("/certificates")',
               x-large,
+              :aria-label='$t("pages.index.sections.certificates.title")'
               color='primary',
               :class='$vuetify.breakpoint.mdAndUp && hover ? "shadow-xl scale-125 -translate-y-1" : "shadow-sm"'
             ) {{ $t('more.base') }} {{ $t('pages.index.sections.certificates.title') }}
