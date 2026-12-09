@@ -8,7 +8,7 @@
           :class='{ "card-view__image": $vuetify.breakpoint.mdAndUp }'
         )
           v-img(
-            lazy-src='https://fakeimg.pl/300/e9ecf2/1e1e24?text=IMG',
+            lazy-src='https://placehold.co/300/e9ecf2/1e1e24?text=IMG',
             :src='"https://assets.codepen.io/2727382/internal/screenshots/pens/" + item.src + ".default.png?fit=cover&format=auto&ha=true&height=540&quality=75&v=2&version=1570964826&width=960"',
             alt='',
             aspect-ratio='1.7'

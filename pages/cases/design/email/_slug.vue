@@ -52,7 +52,7 @@ div
               v-img.mx-auto(
                 :alt='email.img.alt',
                 max-width='600',
-                lazy-src='https://fakeimg.pl/300/e9ecf2/1e1e24?text=IMG',
+                lazy-src='https://placehold.co/300/e9ecf2/1e1e24?text=IMG',
                 :src='email.img.src'
               )
                 template(#placeholder)

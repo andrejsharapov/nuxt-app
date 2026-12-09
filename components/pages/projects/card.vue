@@ -14,7 +14,7 @@
           :class="{ 'card-view__image': $vuetify.breakpoint.mdAndUp }"
         >
           <v-img
-            lazy-src="https://fakeimg.pl/300/e9ecf2/1e1e24?text=IMG"
+            lazy-src="https://placehold.co/300/e9ecf2/1e1e24?text=IMG"
             :src="project.img.src"
             :alt="project.img.alt"
             aspect-ratio="1.7"

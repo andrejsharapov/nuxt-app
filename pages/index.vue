@@ -19,7 +19,7 @@ mixin sheet(color, saturation, size)
         v-hover(#default='{ hover }')
           v-img.rounded-lg(
             v-box-shadow:ay-5,
-            lazy-src='https://fakeimg.pl/300/e9ecf2/1e1e24?text=AUTHOR',
+            lazy-src='https://placehold.co/300/e9ecf2/1e1e24?text=AUTHOR',
             :src='hover ? "/src/author/unicorn.jpg" : "/src/author/author.jpg"',
             :alt='$t("author.name")'
           )
@@ -238,7 +238,7 @@ mixin sheet(color, saturation, size)
               transition='slide-y-reverse-transition'
             )
               img(
-                lazy-src='https://fakeimg.pl/400x280/e9ecf2/1e1e24?text=IMG',
+                lazy-src='https://placehold.co/400x280/e9ecf2/1e1e24?text=IMG',
                 loading='lazy',
                 :src='`/src/certificates/${cert.num}.jpg`',
                 alt='',

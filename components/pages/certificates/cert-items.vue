@@ -31,7 +31,7 @@
             v-icon(color='white') {{ mdiArrowExpand }}
 
           img(
-            lazy-src='https://fakeimg.pl/400x280/e9ecf2/1e1e24?text=IMG',
+            lazy-src='https://placehold.co/400x280/e9ecf2/1e1e24?text=IMG',
             loading='lazy',
             :src='`/src/certificates/${f.num}.jpg`',
             alt='',

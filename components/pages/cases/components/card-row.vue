@@ -11,7 +11,7 @@
           v-img(
             :alt='site.img.alt',
             aspect-ratio='1.7'
-            lazy-src='https://fakeimg.pl/300/e9ecf2/1e1e24?text=IMG',
+            lazy-src='https://placehold.co/300/e9ecf2/1e1e24?text=IMG',
             :src='site.img.src',
             :position='position'
           )
