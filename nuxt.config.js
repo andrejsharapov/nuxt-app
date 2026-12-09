@@ -104,8 +104,11 @@ export default {
   },
   pwa: {
     meta: {
+      canonical: false,
       author: appMeta.app.en.author.name,
       name: appMeta.app.en.author.name,
+      viewport:
+        'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=1',
       nativeUI: true,
       ogHost: appMeta.host.name,
       ogImage: {
@@ -171,6 +174,24 @@ export default {
   sitemap: {
     hostname: `${appMeta.host.url}`,
     gzip: true,
+    exclude: [
+      '/test',
+      '/en/test',
+      'articles',
+      'en/articles',
+      'conferences',
+      'en/conferences',
+      'podcasts',
+      'en/podcasts',
+      'interviews',
+      'en/interviews',
+      'guest-live-streams',
+      'en/guest-live-streams',
+      'works',
+      'en/works',
+      'pricing',
+      'en/pricing',
+    ],
   },
   robots: {
     UserAgent: '*',
