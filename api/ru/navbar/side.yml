@@ -25,7 +25,7 @@ data:
           - action: '$mdiProgressCheck'
             title: Квиз-дизайн
             to: '/cases/design/quiz'
-        title: Веб-дизайн
+        title: UX/UI-дизайн
         to: '/cases/design'
       - action: '$mdiDevices'
         group: 'dev'

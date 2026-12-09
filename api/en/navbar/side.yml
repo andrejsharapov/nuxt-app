@@ -25,7 +25,7 @@ data:
           - action: '$mdiOrderBoolAscendingVariant'
             title: Quiz
             to: '/cases/design/quiz'
-        title: Design
+        title: UX/UI design
         to: '/cases/design'
       - action: '$mdiDevices'
         group: 'dev'

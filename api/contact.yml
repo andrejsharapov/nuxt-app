@@ -13,18 +13,18 @@ contacts:
   - content: '@andrejsharapov'
     icon: $telegramOutline
     title: Telegram
-  - content: andrejsharapov#0036
-    icon: $discordOutline
-    note:
-    title: Discord
+  # - content: andrejsharapov#0036
+  #   icon: $discordOutline
+  #   note:
+  #   title: Discord
   # - content: Andrej Sharapov
   #   icon: $mdiSkypeBusiness
   #   note: 'live:9c920983b0fe9b8e_1'
   #   title: Skype
-  - content: '@andrejsharapov'
-    icon: '$twitterOutline'
-    title: 'X'
-    to: 'https://twitter.com/andrejsharapov'
+  # - content: '@andrejsharapov'
+  #   icon: '$twitterOutline'
+  #   title: 'X'
+  #   to: 'https://twitter.com/andrejsharapov'
   - content: andrejsharapov
     icon: '$vkOutline'
     title: 'VK'
