@@ -7,7 +7,7 @@ chartOptions:
     zoom:
       enabled: false
   title:
-    text: Проектирование и дизайн приложений 2019 - 2025
+    text: Проектирование и дизайн приложений 2019 - 2026
     align: left
   foreColor: var(--light)
   grid:
