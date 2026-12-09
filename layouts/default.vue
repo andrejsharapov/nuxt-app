@@ -333,6 +333,7 @@ export default {
     return {
       htmlAttrs: {
         ...i18nSeo.htmlAttrs,
+        lang: i18nSeo.htmlAttrs?.lang || this.$i18n.locale,
       },
       meta: [
         {
