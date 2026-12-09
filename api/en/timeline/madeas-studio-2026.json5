@@ -1,8 +1,8 @@
 {
   label: 'progress',
   date: '2026-12-01',
-  title: '3D website',
-  caption: 'While working on large-scale projects for a long time, I partially lost touch with some areas and missed quite a few innovations—including the fact that Nuxt 2 reached end-of-life a year ago and Nuxt 4 had already been released. The dilemma was whether to migrate my current website (github.com/andrejsharapov/nuxt-app) to Nuxt 4 or look for a different approach. Since I’m not a fan of building repetitive, cookie-cutter websites, I opted for an unconventional stack and built a new interactive archipelago website powered by Vite + Three.js + PHP + MySQL.',
-  button: 'View Website',
+  title: '3D Website',
+  caption: 'While I was focused on large-scale projects, my personal website built on Nuxt 2 (github.com/andrejsharapov/nuxt-app) became outdated. I faced a choice: migrate it to a newer version of Nuxt or look for a different approach. \r\nInstead of a routine migration to Nuxt 4, I opted for an unconventional stack and built an interactive archipelago-style 3D website using Vite + Three.js + PHP + MySQL. \r\nThe project was quickly optimized for production: scoring 3/4 in PageSpeed (even with WebGL) and 4/4 in SEO and GEO (AEO), complete with integrated analytics and full legal compliance.',
+  button: 'madeas.studio',
   to: 'https://madeas.studio',
 }

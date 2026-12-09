@@ -149,6 +149,10 @@ ol[class] {
   }
 }
 
+.white-space-pre-line {
+  white-space: pre-line;
+}
+
 .scroll-snap-x {
   display: grid;
   grid-auto-flow: column;

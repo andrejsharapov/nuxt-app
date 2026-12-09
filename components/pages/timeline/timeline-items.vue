@@ -25,7 +25,7 @@ v-timeline.timeline-items.my-4(
                 dark,
                 :color='"label--" + l.label'
               ) {{ l.label }}
-          v-card-text.pt-0 {{ l.caption }}
+          v-card-text.pt-0.white-space-pre-line {{ l.caption }}
           v-card-text(v-if='l.button')
             v-btn.primary--text.py-4(
               text,
