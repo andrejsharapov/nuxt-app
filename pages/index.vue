@@ -25,10 +25,11 @@ mixin sheet(color, saturation, size)
           )
             template(#placeholder)
               v-row.fill-height.ma-0(align='center', justify='center')
-                v-progress-circular(indeterminate,
-                color='grey lighten-5',
-                aria-label='loader'
-              )
+                v-progress-circular(
+                  indeterminate,
+                  color='grey lighten-5',
+                  aria-label='loader'
+                )
 
         v-hover(#default='{ hover }')
           v-btn.d-none.d-lg-flex.align-center.mx-auto.mt-auto.mb-0.uppercase(
