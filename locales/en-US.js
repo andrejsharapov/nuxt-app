@@ -1,5 +1,4 @@
 import { appMeta as config } from '../config/app'
-import { designEn, devEn } from '../lib/pricing-services'
 
 export default {
   all: 'All',
@@ -456,8 +455,6 @@ export default {
           action: 'Email me',
         },
       },
-      design: designEn,
-      development: devEn,
     },
     printing: {
       message:

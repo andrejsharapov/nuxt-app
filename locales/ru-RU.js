@@ -1,5 +1,4 @@
 import { appMeta as config } from '../config/app'
-import { designRu, devRu } from '../lib/pricing-services'
 
 export default {
   all: 'Все',
@@ -454,8 +453,6 @@ export default {
           action: 'Напишите мне',
         },
       },
-      design: designRu,
-      development: devRu,
     },
     printing: {
       message:
