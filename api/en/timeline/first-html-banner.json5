@@ -3,4 +3,6 @@
   date: '2017-10-16',
   title: 'HTML5 banners',
   caption: 'In October 2017, I started working with Google Web Designer and developing html5 banners.',
+  button: 'Banners',
+  to: '/cases/dev/banners/',
 }

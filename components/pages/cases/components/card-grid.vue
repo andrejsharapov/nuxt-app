@@ -4,8 +4,8 @@
     <nuxt-link
       :to="
         customPath
-          ? `${customPath}/${site.slug}`
-          : `${$nuxt.$route.path}/${site.slug}`
+          ? `${customPath}${site.slug}/`
+          : `${$nuxt.$route.path}${site.slug}/`
       "
     >
       <v-hover v-slot="{ hover }">

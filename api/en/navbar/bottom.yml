@@ -1,37 +1,48 @@
 data:
-  - action: "$mdiHomeRoof"
+  - action: '$mdiHomeRoof'
     title: Home
-    to: "/en"
-  - action: "$mdiBriefcaseEyeOutline"
+    to: '/en/'
+
+  - action: '$mdiBriefcaseEyeOutline'
     title: Cases
-    to: "/cases"
-  - action: "$mdiTimelineOutline"
+    to: '/cases/'
+
+  - action: '$mdiTimelineOutline'
     title: Timeline
-    to: "/timeline"
-  - action: "$mdiContactsOutline"
+    to: '/timeline/'
+
+  - action: '$mdiContactsOutline'
     title: Contact
-    to: "/contact"
-  - action: "$mdiFileCertificateOutline"
+    to: '/contact/'
+
+  - action: '$mdiFileCertificateOutline'
     title: Certificates
-    to: "/certificates"
-  - action: "$mdiCodeJson"
-    title: Pure Code
-    to: "/works/coding"
-  - action: "$mdiVectorPolylineEdit"
-    title: Photoshop
-    to: "/works/photoshop"
-  - action: "$mdiDraw"
-    title: Drawings
-    to: "/works/drawings"
-  - action: "$mdiPrinter3d"
-    title: 3D Models
-    to: "/works/modeling"
-  - action: "$mdiPrinterOutline"
-    title: Printing
-    to: "/works/printing"
-  # - action: '$mdiScriptText'
-  #   title: Pricing
-  #   to: '/pricing'
-  - action: "$mdiLightbulbOnOutline"
+    to: '/certificates/'
+
+  - action: '$mdiLightbulbOnOutline'
     title: Projects
-    to: "/projects"
+    to: '/projects/'
+
+  - action: '$mdiScriptText'
+    title: Pricing
+    to: '/pricing/'
+
+  # - action: '$mdiCodeJson'
+  #   title: Pure Code
+  #   to: '/works/coding/'
+
+  # - action: '$mdiVectorPolylineEdit'
+  #   title: Photoshop
+  #   to: '/works/photoshop/'
+
+  # - action: '$mdiDraw'
+  #   title: Drawings
+  #   to: '/works/drawings/'
+
+  # - action: '$mdiPrinter3d'
+  #   title: 3D Models
+  #   to: '/works/modeling/'
+
+  # - action: '$mdiPrinterOutline'
+  #   title: Printing
+  #   to: '/works/printing/'

@@ -1,37 +1,48 @@
 data:
-  - action: "$mdiHomeRoof"
+  - action: '$mdiHomeRoof'
     title: Главная
-    to: "/"
-  - action: "$mdiBriefcaseEyeOutline"
+    to: '/'
+
+  - action: '$mdiBriefcaseEyeOutline'
     title: Кейсы
-    to: "/cases"
-  - action: "$mdiTimelineOutline"
+    to: '/cases/'
+
+  - action: '$mdiTimelineOutline'
     title: Timeline
-    to: "/timeline"
-  - action: "$mdiContactsOutline"
+    to: '/timeline/'
+
+  - action: '$mdiContactsOutline'
     title: Контакты
-    to: "/contact"
-  - action: "$mdiFileCertificateOutline"
+    to: '/contact/'
+
+  - action: '$mdiFileCertificateOutline'
     title: Сертификаты
-    to: "/certificates"
-  - action: "$mdiCodeJson"
-    title: Кодинг
-    to: "/works/coding"
-  - action: "$mdiVectorPolylineEdit"
-    title: Фотошоп
-    to: "/works/photoshop"
-  - action: "$mdiDraw"
-    title: Рисунки
-    to: "/works/drawings"
-  - action: "$mdiPrinter3d"
-    title: 3D Модели
-    to: "/works/modeling"
-  - action: "$mdiPrinterOutline"
-    title: Полиграфия
-    to: "/works/printing"
-  # - action: '$mdiScriptText'
-  #   title: Цены
-  #   to: '/pricing'
-  - action: "$mdiLightbulbOnOutline"
+    to: '/certificates/'
+
+  - action: '$mdiLightbulbOnOutline'
     title: Проекты
-    to: "/projects"
+    to: '/projects/'
+
+  - action: '$mdiScriptText'
+    title: Цены
+    to: '/pricing/'
+
+  # - action: '$mdiCodeJson'
+  #   title: Кодинг
+  #   to: '/works/coding/'
+
+  # - action: '$mdiVectorPolylineEdit'
+  #   title: Фотошоп
+  #   to: '/works/photoshop/'
+
+  # - action: '$mdiDraw'
+  #   title: Рисунки
+  #   to: '/works/drawings/'
+
+  # - action: '$mdiPrinter3d'
+  #   title: 3D Модели
+  #   to: '/works/modeling/'
+
+  # - action: '$mdiPrinterOutline'
+  #   title: Полиграфия
+  #   to: '/works/printing/'

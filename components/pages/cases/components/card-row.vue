@@ -45,7 +45,7 @@
                 ) {{ tag }}
 
           v-btn.my-3.mt-sm-4(
-            :to='`${$nuxt.$route.path}/${site.slug}`',
+            :to='`${$nuxt.$route.path}${site.slug}/`',
             :text='$vuetify.breakpoint.smAndUp',
             :large='$vuetify.breakpoint.xs',
             :block='$vuetify.breakpoint.xs',

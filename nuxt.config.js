@@ -166,6 +166,7 @@ export default {
     webvisor: true,
   },
   router: {
+    trailingSlash: true,
     middleware: [
       //
       'strict-locale-detect',
@@ -190,7 +191,7 @@ export default {
       'en/guest-live-streams',
       'works',
       'en/works',
-      'pricing',
+      // 'pricing',
       'en/pricing',
     ],
   },
@@ -313,6 +314,7 @@ export default {
   generate: {
     dir: 'dist',
     fallback: true,
-    routes: allDynamicPages,
+    routes: allDynamicPages(),
+    subFolders: true,
   },
 }

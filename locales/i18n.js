@@ -7,7 +7,6 @@ export const defaultLocale = 'ru'
 
 // Производные, чтобы никто больше не хардкодил ['en', 'ru']
 export const localeCodes = locales.map((l) => l.code)
-
 export const isLocale = (code) => localeCodes.includes(code)
 
 // Ключ cookie, которым запоминаем выбор пользователя
