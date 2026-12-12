@@ -39,7 +39,16 @@ Open Source Web developer Portfolio on GitHub | Andrej Sharapov · Ui/Ux Designe
 
 Feedback, bug reports, and pull requests are welcome. Please read the [Wiki][wiki] before contributing. Read the detailed information about contributions in the [CONTRIBUTING.md][contributing] file.
 
-> **Note:** If you fork or reuse this repository for your own portfolio, please make sure to replace all personal details, contacts, tax ID (INN), and legal documents in the `locales/` directory with your own before deploying.
+## Forking and Reuse
+
+If you fork or reuse this repository for your own portfolio, please make sure to replace all personal details (name, contacts, tax ID/INN) and the legal documents in the `api/docs/` directory with your own before deploying:
+
+- `api/docs/oferta.md` - service offer agreement (acceptance, pricing, IP terms);
+- `api/docs/privacy.md` - privacy policy (analytics, data processing);
+- `api/docs/terms.md` - site terms of use.
+
+> [!IMPORTANT]
+> Do not publish these documents with someone else's details - they are legally binding once the site goes live.
 
 [:fish: Swim to up](#nuxt-app)
 

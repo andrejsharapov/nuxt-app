@@ -1,28 +1,40 @@
 content:
   information:
-    - icon: '$mdiShieldLock'
+    - icon: '$mdiShieldAccountOutline'
       model: false
-      title: Конфиденциальность
+      title: Политика конфиденциальности
       to: privacy
       type: green accent-1
-      update: '2017-02-25'
+      update: '2026-12-12'
+
     - icon: '$mdiAccountCheckOutline'
       model: false
-      title: Соглашение
+      title: Условия использования сайта
       to: terms
       type: 'light-blue lighten-5'
-      update: '2026-11-15'
+      update: '2026-11-12'
+
+    - icon: '$mdiHandshakeOutline'
+      model: false
+      title: Договор-оферта
+      to: terms
+      type: 'red lighten-5'
+      update: '2026-11-12'
+
   license:
     icon: '$mdiLicense'
     subtitle: MIT License
     title: Лицензия
     to: 'https://github.com/andrejsharapov/nuxt-app/blob/master/LICENSE'
     type: 'amber lighten-4'
+
   message: ''
+
   versions:
     date: #'YYYY-MM-DD'
     tag: 1.0.0
     ref: 'commit'
     to: 'https://github.com/andrejsharapov/nuxt-app/commit/'
     type: 'indigo lighten-4'
+
 title: footer-color-content

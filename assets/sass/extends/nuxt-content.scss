@@ -18,10 +18,10 @@
 
     &::before {
       content: '';
-      display: inline-block;
       position: absolute;
       top: 0.45em;
       left: 0;
+      display: inline-block;
       width: 0.625rem;
       height: 0.625rem;
       border: 0.125rem solid var(--info);
@@ -40,9 +40,9 @@
 
     .filename {
       position: absolute;
-      z-index: 1;
       top: 0.625rem;
       right: 0.25rem;
+      z-index: 1;
       padding: 0.15rem 0.35rem;
       color: var(--gray);
       font-size: 0.825rem;
@@ -83,19 +83,19 @@
     opacity: 1 !important;
 
     .toolbar-item {
+      margin: 0 var(--px);
+
       @supports (display: contents) {
         display: contents !important;
       }
 
-      margin: 0 var(--px);
-
       > span {
+        color: var(--light) !important;
         background-image: linear-gradient(
           45deg,
           var(--orange),
           var(--pink)
         ) !important;
-        color: var(--light) !important;
       }
     }
 
@@ -105,11 +105,11 @@
     }
 
     button {
-      display: none;
       position: absolute !important;
       bottom: 0 !important;
-      box-shadow: none;
+      display: none;
       color: var(--light) !important;
+      box-shadow: none;
     }
 
     .copy-to-clipboard-button {

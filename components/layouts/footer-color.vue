@@ -29,7 +29,7 @@
             v-subheader {{ $t("app.general-information") }}
             template(v-for='(value, index) in doc.content.information')
               //- SECTION DIALOG
-              v-dialog(v-model='value.model', :key='index', persistent)
+              v-dialog(v-model='value.model', :key='index', persistent, max-width='70vw')
                 template(#activator='{ on }')
                   v-list-item(:key='index', v-on='on')
                     v-list-item-avatar(:color='value.type')
@@ -43,7 +43,7 @@
                 v-card(tile)
                   v-banner(single-line, sticky, color='white')
                     v-card-actions
-                      v-card-title.pa-0.grey--text.text--darken-1 {{ $t("app.last-revised") }}, {{ formatDate(value.update) }}
+                      v-card-subtitle.pa-0.grey--text.text--darken-1 {{ $t("app.last-revised") }}, {{ formatDate(value.update) }}
                       v-spacer
                       v-btn(
                         color='grey darken-1',
@@ -51,25 +51,15 @@
                         @click='value.model = false'
                       )
                         v-icon $mdiClose
+                    v-divider
                   v-card-text.pt-2
                     template(v-if='value.to === "privacy"')
                       nuxt-content(:document='privacy')
                     template(v-if='value.to === "terms"')
                       nuxt-content(:document='terms')
+                    template(v-if='value.to === "oferta"')
+                      nuxt-content(:document='oferta')
                 //- !SECTION
-
-            //- license
-            //- v-subheader {{ $t("app.license") }}
-            //- v-list-item(
-            //-   :href='doc.content.license.to',
-            //-   target='_blank',
-            //-   rel='noopener noreferrer'
-            //- )
-            //-   v-list-item-avatar(:color='doc.content.license.type')
-            //-     v-icon(size='28', color='blue-grey darken-4') {{ doc.content.license.icon }}
-            //-   v-list-item-content
-            //-     v-list-item-title {{ $t("app.license") }}
-            //-     v-list-item-subtitle {{ doc.content.license.subtitle }}
 
           v-divider
 
@@ -95,7 +85,12 @@
 </template>
 
 <script>
-import { mdiTagOutline, mdiHeart, mdiMenuDown } from '@mdi/js'
+import {
+  mdiTagOutline,
+  mdiHeart,
+  mdiMenuDown,
+  mdiHandshakeOutline,
+} from '@mdi/js'
 
 export default {
   name: 'FooterColor',
@@ -104,6 +99,7 @@ export default {
     mdiTagOutline,
     mdiHeart,
     mdiMenuDown,
+    mdiHandshakeOutline,
     privacy: null,
     terms: null,
   }),
