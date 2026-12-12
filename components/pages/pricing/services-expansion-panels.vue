@@ -47,21 +47,41 @@ v-card.services-expansion-panels.mb-6(v-box-shadow='$vuetify.theme.dark ? 3 : 6'
             v-model='showDesc',
             color='primary'
           )
-            v-btn.rounded(icon, aria-label='collapse All', @click='collapseAll')
-              v-icon {{ mdiViewSequential }}
-            v-btn.rounded(icon, aria-label='expand All', @click='expandAll')
-              v-icon {{ mdiFormatLineWeight }}
-
-          v-btn.ml-1.rounded(
-            v-model='singleExpand',
-            aria-label='single Expand',
-            icon,
-            width='48',
-            height='48',
-            active-class='primary--text',
-            @click='singleExpand = !singleExpand'
-          )
-            v-icon {{ singleExpand ? mdiCollapseAllOutline : mdiExpandAllOutline }}
+            v-tooltip(top)
+              template(#activator='{on: collapse}') 
+                v-btn.rounded(
+                  icon,
+                  aria-label='collapse All',
+                  v-on='collapse',
+                  @click='collapseAll'
+                )
+                  v-icon {{ mdiViewSequential }}
+              span Свернуть все
+            v-tooltip(top)
+              template(#activator='{on: expand}') 
+                v-btn.rounded(
+                  icon,
+                  aria-label='expand All',
+                  v-on='expand',
+                  @click='expandAll'
+                )
+                  v-icon {{ mdiFormatLineWeight }}
+              span Развернуть все
+          
+          v-tooltip(top)
+            template(#activator='{on: singleOpen}')
+              v-btn.ml-1.rounded(
+                v-model='singleExpand',
+                aria-label='single Expand',
+                icon,
+                width='48',
+                height='48',
+                active-class='primary--text',
+                v-on='singleOpen',
+                @click='singleExpand = !singleExpand'
+              )
+                v-icon {{ singleExpand ? mdiCollapseAllOutline : mdiExpandAllOutline }}
+            span Открывать по одному
 
       //- ФИЛЬТР КАТЕГОРИЙ (порядок = порядок в пропсе categories)
       .d-flex.flex-wrap.align-center.px-3.pb-3.gap-2
