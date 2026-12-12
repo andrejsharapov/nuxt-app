@@ -9,8 +9,7 @@
     v-row
       //- SECTION MENU
       v-col.py-0(
-        cols='auto',
-        :class='$vuetify.breakpoint.xs ? "text-center" : "text-right"'
+        cols='6',
       )
         v-menu(
           top,
@@ -88,27 +87,22 @@
                 v-list-item-subtitle {{ formatDate(lastCommitDate) }}
       //- /SECTION
 
-      //- SECTION BUTTONS
-      lazy-s-github-buttons
-      //- /SECTION
-
-      v-col.mt-4.mt-sm-0.mr-auto.py-0.d-flex.align-center.justify-center(
-        cols='auto',
-        sm='11',
-        md='7',
-        offset-x
-      )
-        span {{ $t('author.self-employed') }} · {{ $t('author.inn.name') + ': ' + $t('author.inn.value') }}
+      v-col.mt-sm-0.ml-auto.py-0.d-flex.align-center.justify-end(cols='6')
+        .mr-16 with&nbsp;
+          v-icon.heart(color='pink', size='18') {{ mdiHeart }}
+          | &nbsp;
+          .d-inline-flex.align-center andrejsharapov
 </template>
 
 <script>
-import { mdiTagOutline, mdiMenuDown } from '@mdi/js'
+import { mdiTagOutline, mdiHeart, mdiMenuDown } from '@mdi/js'
 
 export default {
   name: 'FooterColor',
   data: () => ({
     docs: null,
     mdiTagOutline,
+    mdiHeart,
     mdiMenuDown,
     privacy: null,
     terms: null,
@@ -169,3 +163,20 @@ export default {
   },
 }
 </script>
+
+<style scoped>
+.heart {
+  display: inline-block;
+  animation: heart calc(var(--base-time) * 4) var(--cubic) infinite;
+}
+
+@keyframes heart {
+  49% {
+    transform: scale(0.7);
+  }
+
+  50% {
+    transform: scale(0.5);
+  }
+}
+</style>

@@ -12857,13 +12857,6 @@ vue-eslint-parser@^9.4.3:
     lodash "^4.17.21"
     semver "^7.3.6"
 
-vue-github-button@1.0.3:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/vue-github-button/-/vue-github-button-1.0.3.tgz#51940dc1c1e79cf0241c8081926955121178a5cd"
-  integrity sha512-V5UsnUXblf0xyOEIUBnkYBCjMal5IwJbCej+0gZ0UWsbptf8OaHg/BYfUvbuLbcAtSH/Wpk00iIXCiJWjpZ8XQ==
-  dependencies:
-    github-buttons "^2.0.1"
-
 vue-hot-reload-api@^2.3.0:
   version "2.3.4"
   resolved "https://registry.yarnpkg.com/vue-hot-reload-api/-/vue-hot-reload-api-2.3.4.tgz#532955cc1eb208a3d990b3a9f9a70574657e08f2"

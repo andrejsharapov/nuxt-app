@@ -28,9 +28,6 @@
 
       v-col(cols='12')
         s-social-icons.d-flex.flex-wrap.justify-center
-
-      v-col(cols='12')
-        p.text-center.text-sm-right.mt-4 {{ $t("author.region") }}
 </template>
 
 <script>
