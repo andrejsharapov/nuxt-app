@@ -86,7 +86,7 @@ export default {
         hid: 'icon-favicon',
       },
       { rel: 'image_src', href: appMeta.host.url + appMeta.app.share },
-      { rel: 'dns-prefetch', href: 'https://images.unsplash.com' },
+      // { rel: 'dns-prefetch', href: '' },
     ],
   },
   i18n: {
@@ -191,7 +191,7 @@ export default {
       'en/guest-live-streams',
       'works',
       'en/works',
-      // 'pricing',
+      'pricing',
       'en/pricing',
     ],
   },

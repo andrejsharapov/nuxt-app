@@ -7,7 +7,7 @@ category:
 title: VS Code Comments
 description: Comments in VS Code
 img:
-  src: 'https://images.unsplash.com/photo-1553255998-b126f284b1b9?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80'
+  src: ''
   alt: VS Code Comments
 
 source:

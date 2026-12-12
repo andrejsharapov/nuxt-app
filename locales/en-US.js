@@ -103,8 +103,8 @@ export default {
     },
     themes: {
       name: 'Theme preferences',
-      light: 'Light theme',
-      dark: 'Dark theme',
+      light: 'Light',
+      dark: 'Dark',
       system: 'Sync with system',
     },
   },

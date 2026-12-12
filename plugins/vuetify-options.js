@@ -80,7 +80,6 @@ import instagramOutline from '@/components/icons/instagram-outline'
 import telegramOutline from '@/components/icons/telegram-outline'
 import pinterestOutline from '@/components/icons/pinterest-outline'
 import discordOutline from '@/components/icons/discord-outline'
-import unsplashOutline from '@/components/icons/unsplash-outline'
 import devToOutline from '@/components/icons/dev-to-outline'
 
 export default function ({ app }) {
@@ -175,9 +174,6 @@ export default function ({ app }) {
         },
         discordOutline: {
           component: discordOutline,
-        },
-        unsplashOutline: {
-          component: unsplashOutline,
         },
         devToOutline: {
           component: devToOutline,

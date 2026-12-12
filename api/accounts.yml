@@ -30,7 +30,3 @@ data:
   # - icon: '$'
   #   title: 'NPM'
   #   to: 'https://www.npmjs.com/~andrejsharapov'
-
-  # - icon: '$unsplashOutline'
-  #   title: 'Unsplash'
-  #   to: 'https://unsplash.com/@andrejsharapov/likes'

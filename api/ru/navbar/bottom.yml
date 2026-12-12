@@ -7,9 +7,9 @@ data:
     title: Кейсы
     to: '/cases/'
 
-  - action: '$mdiTimelineOutline'
-    title: Timeline
-    to: '/timeline/'
+  - action: '$mdiScriptText'
+    title: Цены
+    to: '/pricing/'
 
   - action: '$mdiContactsOutline'
     title: Контакты
@@ -23,9 +23,9 @@ data:
     title: Проекты
     to: '/projects/'
 
-  - action: '$mdiScriptText'
-    title: Цены
-    to: '/pricing/'
+  - action: '$mdiTimelineOutline'
+    title: Timeline
+    to: '/timeline/'
 
   # - action: '$mdiCodeJson'
   #   title: Кодинг

@@ -2,121 +2,151 @@ data:
   - action: '$mdiHomeRoof'
     title: Главная
     to: '/'
+
   - action: '$mdiFolderOpen'
+    title: Кейсы
+    to: '/cases/'
     nested:
       - action: '$mdiPaletteOutline'
+        title: UX/UI-дизайн
+        to: '/cases/design/'
         group: 'design'
         child:
           - action: '$mdiCellphoneLink'
             title: Сайты
             to: '/cases/design/websites/'
+
           - action: '$mdiCellphoneCog'
             title: Приложения
             to: '/cases/design/apps/'
+
           - action: '$mdiVectorRadius'
             title: Логотипы
             to: '/cases/design/logo/'
+
           - action: '$mdiVectorCurve'
             title: Иллюстрации
             to: '/cases/design/illustrations/'
+
           - action: '$mdiEmailFastOutline'
             title: Email-рассылки
             to: '/cases/design/email/'
+
           - action: '$mdiProgressCheck'
             title: Квиз-дизайн
             to: '/cases/design/quiz/'
-        title: UX/UI-дизайн
-        to: '/cases/design/'
+
       - action: '$mdiDevices'
+        title: Разработка
+        to: '/cases/dev/'
         group: 'dev'
         child:
           - action: '$mdiResponsive'
             title: Сайты
             to: '/cases/dev/websites/'
+
           - action: '$mdiTabletCellphone'
             title: Приложения
             to: '/cases/dev/apps/'
+
             disabled: true
           - action: '$mdiVectorBezier'
             title: HTML5 Баннеры
             to: '/cases/dev/banners/'
+
           - action: '$mdiEmailSyncOutline'
             disabled: true
             title: Верстка писем
             to: '/cases/dev/email/'
-        title: Разработка
-        to: '/cases/dev/'
+
       - action: '$mdiDotsHorizontal'
+        title: Еще
         group: 'works'
         child:
           - action: '$mdiPrinter3d'
             title: 3D Модели
             to: '/works/modeling/'
+
           - action: '$mdiCodeJson'
             title: Кодинг
             to: '/works/coding/'
+
           - action: '$mdiVectorPolylineEdit'
             title: Фотошоп
             to: '/works/photoshop/'
+
           - action: '$mdiPrinterOutline'
             title: Полиграфия
             to: '/works/printing/'
+
           - action: '$mdiDraw'
             title: Рисунки
             to: '/works/drawings/'
-        title: Еще
-    title: Кейсы
-    to: '/cases/'
+
   - action: '$mdiScriptText'
+    title: Цены
+    to: '/pricing/'
     group: 'pricing'
     nested:
       - action: '$mdiPaletteSwatchOutline'
         disabled: false
-        title: Веб-дизайн
-        to: '/pricing/design/'
-      - action: '$vsCode'
-        disabled: false
-        title: Разработка
-        to: '/pricing/dev/'
-    title: Цены
-    to: '/pricing/'
+        title: Услуги и цены
+        to: '/pricing/'
+
+      # - action: '$mdiPaletteSwatchOutline'
+      #   disabled: false
+      #   title: Веб-дизайн
+      #   to: '/pricing/design/'
+
+      # - action: '$vsCode'
+      #   disabled: false
+      #   title: Разработка
+      #   to: '/pricing/dev/'
+
   - action: '$mdiAccount'
+    title: Автор
+    to: '#'
     nested:
       - action: '$mdiFileCertificateOutline'
         title: Сертификаты
         to: '/certificates/'
+
       - action: '$mdiTimelineOutline'
         title: Timeline
         to: '/timeline/'
+
       - action: '$mdiLightbulbOnOutline'
         title: Проекты
         to: '/projects/'
+
       - action: '$mdiContactsOutline'
         title: Контакты
         to: '/contact/'
-      # - action: "$mdiBookOpenPageVariantOutline"
+
+      # - action: '$mdiBookOpenPageVariantOutline'
       #   title: Статьи
-      #   to: "/articles/"
+      #   to: '/articles/'
       # - action: '$mdiDotsHorizontal'
+      #   title: Еще
+      #   to: '#'
       #   group: 'more'
       #   child:
       #     - action: '$mdiVideoWirelessOutline'
       #       disabled: true
       #       title: Стримы
       #       to: '/guest-live-streams/'
+
       #     - action: '$mdiMicrophoneOutline'
       #       disabled: true
       #       title: Интервью
       #       to: '/interviews/'
+
       #     - action: '$mdiPodcast'
       #       disabled: true
       #       title: Подскасты
       #       to: '/podcasts/'
+
       #     - action: '$mdiAccountGroupOutline'
       #       disabled: true
       #       title: Конференции
       #       to: '/conferences/'
-      #   title: Еще
-      #   to: '#'
-    title: Автор
-    to: '#'

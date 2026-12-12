@@ -7,9 +7,9 @@ data:
     title: Cases
     to: '/cases/'
 
-  - action: '$mdiTimelineOutline'
-    title: Timeline
-    to: '/timeline/'
+  - action: '$mdiScriptText'
+    title: Pricing
+    to: '/pricing/'
 
   - action: '$mdiContactsOutline'
     title: Contact
@@ -23,9 +23,9 @@ data:
     title: Projects
     to: '/projects/'
 
-  - action: '$mdiScriptText'
-    title: Pricing
-    to: '/pricing/'
+  - action: '$mdiTimelineOutline'
+    title: Timeline
+    to: '/timeline/'
 
   # - action: '$mdiCodeJson'
   #   title: Pure Code
