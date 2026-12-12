@@ -57,7 +57,11 @@ div
               )
                 template(#placeholder)
                   v-row.fill-height.ma-0(align='center', justify='center')
-                    v-progress-circular(indeterminate, color='grey lighten-5')
+                    v-progress-circular(
+                      indeterminate,
+                      color='grey lighten-5',
+                      aria-label='image loader'
+                    )
         //- /SECTION
 
         //- SECTION info

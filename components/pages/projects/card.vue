@@ -28,6 +28,7 @@
                 <v-progress-circular
                   indeterminate
                   color="grey lighten-5"
+                  aria-label="image loader"
                 />
               </v-row>
             </template>

@@ -28,7 +28,7 @@ mixin sheet(color, saturation, size)
                 v-progress-circular(
                   indeterminate,
                   color='grey lighten-5',
-                  aria-label='loader'
+                  aria-label='image loader'
                 )
 
         v-hover(#default='{ hover }')

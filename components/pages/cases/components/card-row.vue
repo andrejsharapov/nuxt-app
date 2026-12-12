@@ -17,7 +17,11 @@
           )
             template(#placeholder)
               v-row.fill-height.ma-0(align='center', justify='center')
-                v-progress-circular(indeterminate, color='grey lighten-5')
+                v-progress-circular(
+                  indeterminate,
+                  color='grey lighten-5',
+                  aria-label='image loader'
+                )
 
       v-col(cols='12', md='8')
         v-card.mt-sm-4.ml-0.ml-lg-4(flat, color='transparent')

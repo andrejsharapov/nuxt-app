@@ -133,7 +133,11 @@ v-card.card-logos.fill-height.d-flex.flex-column(v-box-shadow='$vuetify.theme.da
       )
         template(#placeholder)
           v-row.fill-height.ma-0(align='center', justify='center')
-            v-progress-circular(indeterminate, color='grey lighten-5')
+            v-progress-circular(
+              indeterminate,
+              color='grey lighten-5',
+              aria-label='image loader'
+            )
 
     template(v-if='logoView')
       v-img.pa-4.mx-auto(
@@ -143,7 +147,11 @@ v-card.card-logos.fill-height.d-flex.flex-column(v-box-shadow='$vuetify.theme.da
       )
         template(#placeholder)
           v-row.fill-height.ma-0(align='center', justify='center')
-            v-progress-circular(indeterminate, color='grey lighten-5')
+            v-progress-circular(
+              indeterminate,
+              color='grey lighten-5',
+              aria-label='image loader'
+            )
 
   //- ANCHOR 4/4 switch
   .d-flex.justify-center.align-center.flex-shrink-0
